@@ -1,0 +1,1 @@
+1.0.1,https://github.com/nikakis30gr/ESP32-OTA/raw/refs/heads/main/tft_2_OTA_1.ino.bin
